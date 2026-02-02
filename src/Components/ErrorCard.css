@@ -1,0 +1,59 @@
+.error-card{
+     padding: 25px 30px;
+    /* border: 1px solid black; */
+    box-shadow: 5px 5px 50px rgba(40, 54, 55, 0.266);
+    width: 30rem;
+    min-height: 17rem;
+    height: auto;
+    border-radius: 25px;
+    background-color:  #fbe8e4;
+    /* background-color: hsl(var(--destructive) / 0.05); */
+    display: flex;
+flex-direction: column;
+    /* justify-content: center; */
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.error-card h2{
+    color: red;
+}
+
+.error-card p{
+    color: rgb(97, 91, 91);
+    margin-bottom: 20px;
+}
+
+.icon-box{
+    width: min-content;
+    padding:15px;
+    background-color: rgb(247, 185, 185);
+    border-radius: 50%;
+    
+}
+
+#back-to-home{
+    border: none;
+    cursor: pointer;
+    border: 1px solid red;
+    border-radius: 12px;
+    padding: 10px 16px;
+    font-weight: 600;
+    color: red;
+    background-color: rgba(249, 224, 224, 0.873);
+}
+
+
+@media(max-width:500px){
+    .error-card{
+        width:90vw;
+    }
+
+    .error-card h2{
+        font-size: 1.2rem;
+    }
+
+    .error-card p{
+        font-size:16px;
+    }
+}

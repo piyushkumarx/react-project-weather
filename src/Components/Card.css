@@ -1,0 +1,59 @@
+.card{
+    padding: 25px 30px;
+    /* border: 1px solid black; */
+    box-shadow: 5px 5px 50px rgba(40, 54, 55, 0.266);
+    width: 30rem;
+    height: auto;
+    border-radius: 25px;
+    background-color: #fdfffff5
+}
+
+.smallcard{
+    display: flex;
+    justify-content: space-between;
+}
+
+.place{
+    font-size: 1.7rem;
+}
+
+.celcius-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.time{
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+.celcius{
+
+    font-size: 5rem;
+    font-weight: 600;
+
+}
+
+@media(max-width:500px){
+    .card{
+        width: 93%;
+        padding: 25px 15px;
+        
+        
+    }
+
+    .card h1{
+        font-size: 26px;
+    }
+
+    .time{
+        font-size: 13px;
+        opacity: 0.7;
+    }
+
+    .celcius{
+        font-size: 50px;
+    }
+}
